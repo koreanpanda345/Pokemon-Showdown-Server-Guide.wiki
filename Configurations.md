@@ -44,6 +44,7 @@ Config.defaultserver = {
     httpport: 80, // The http port, which is what port the server is on through http.
     altport: 8000, // Alternative port
     registered: true
-};```
+};
+```
 
 Thats all you need to worry about in the config files.
