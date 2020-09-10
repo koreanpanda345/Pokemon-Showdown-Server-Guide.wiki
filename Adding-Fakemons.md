@@ -1,4 +1,4 @@
-To add fakemons there are three files that needed to be modified to add the fakemon in. Theses files are in the server/data folder, but the files are pokedex.ts, learnset.ts, and format-data.ts. ability.ts, and move.ts are for adding new mons, which I will cover later.
+To add fakemons there are three files that needed to be modified to add the fakemon in. Theses files are in the server/data folder, but the files are pokedex.ts, learnset.ts, and format-data.ts. ability.ts, and move.ts are for adding new moves and abilities, which I will cover later.
 
 In the pokedex.ts file, the structure looks something like this
 ```ts
