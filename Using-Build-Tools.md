@@ -6,7 +6,7 @@ If you don't know what a .bat file is, then I suggest you go and learn bash/shel
 
 anyways this is what the .bat file looked like.
 ```bash
-npm run build
+npm run build-full
 # I made .bat files to run the client and the server 
 # so I don't need to do any extra steps to test something.
 start client.bat 
